@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;800;900&display=swap");
+
+body {
+  background: linear-gradient(to bottom right, var(--primary), #171818); /* Updated gradient */
+  color: var(--accent); /* Use accent color for text */
+  font-family: "Inter", sans-serif;
+  transition: 0.4s ease-in;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+:root {
+  --primary: #1a1a1a; /* Black */
+  --secondary: #ff0000; /* Red */
+  --accent: #ffffff; /* White for text */
+}
+
+/* For Login form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  background-color: var(--primary); /* Updated to primary color */
+  border-radius: 15px;
+  transition: 0.4s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background-image: linear-gradient(163deg, #ff3939 0%, #ff3939 100%); /* Updated gradient */
+  border-radius: 15px;
+  transition: all 0.3s;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.card2 {
+  padding: 15px;
+  border-radius: 10px;
+  transition: all 0.2s;
+}
+
+.card2:hover {
+  transform: scale(0.98);
+}
+
+.card:hover {
+  box-shadow: 0px 0px 20px 1px rgba(255, 13, 0, 0.3);
+}
+
+#heading {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--accent); /* Use accent color */
+  font-size: 1.5em;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: var(--primary); /* Updated to primary color */
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-icon {
+  height: 1.3em;
+  width: 1.3em;
+  fill: var(--accent); /* Use accent color */
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #d3d3d3;
+  font-size: 14px;
+}
+
+.form .btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.button1,
+.button2,
+.button3 {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  transition: 0.4s ease-in-out;
+  background-color: var(--primary); /* Updated to primary color */
+  color: var(--accent); /* Use accent color */
+  font-size: 14px;
+}
+
+.button1:hover {
+  background-color: var(--secondary); /* Change hover color to secondary */
+  color: var(--accent);
+}
+
+.button2:hover {
+  background-color: black;
+  color: var(--accent);
+}
+
+.button3 {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.button3:hover {
+  background-color: var(--secondary);
+  color: var(--accent);
+}
+
+/* Ensure navbar and footer are visible */
+.navbar,
+.footer {
+  z-index: 2;
+}
+
+footer {
+  margin-top: auto;
+  padding: 10px;
+  text-align: center;
+  background-color: var(--primary); /* Updated to primary color */
+  color: var(--accent); /* Use accent color */
+}
+
+/* Tailwind utility overrides */
+.bg-primary {
+  background-color: var(--primary); /* Use primary color */
+}
+
+.bg-secondary {
+  background-color: var(--secondary); /* Use secondary color */
+}
+
+.text-accent {
+  color: var(--accent); /* Use accent color */
+}
+
+.gradient-bg {
+  background: linear-gradient(to bottom right, var(--primary), #171818); /* Updated gradient */
+}
